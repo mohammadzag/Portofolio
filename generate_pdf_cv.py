@@ -27,7 +27,7 @@ def generate_pdf(output_dir=r"c:\Users\mohaz\OneDrive\Desktop\CV"):
     
     pdf.set_font("helvetica", "B", 9.5)
     pdf.set_text_color(80, 80, 80)
-    pdf.cell(0, 5, "CYBERSECURITY GRADUATE | JUNIOR SOC ANALYST | DFIR ANALYST", new_x="LMARGIN", new_y="NEXT", align="C")
+    pdf.cell(0, 5, "SOC ANALYST & TECHNICAL SUPPORT ENGINEER | CYBERSECURITY SPECIALIST", new_x="LMARGIN", new_y="NEXT", align="C")
     
     # Contact Details Single Centered Line
     pdf.set_x(36)
@@ -75,13 +75,12 @@ def generate_pdf(output_dir=r"c:\Users\mohaz\OneDrive\Desktop\CV"):
     pdf.set_font("helvetica", "", 9.2)
     pdf.set_text_color(40, 40, 40)
     summary_text = (
-        "Highly motivated Cybersecurity graduate from Tafila Technical University, Computer & Digital Skills Teacher, "
-        "and experienced academic Teaching Assistant with a proven track record in threat analysis, digital forensics, "
-        "and network security. Possesses hands-on training with the National Cybersecurity Center (NCSC) in critical "
-        "infrastructure defense and incident response. Co-founder of the Jordan Cybersecurity Club (JCC) platform, "
-        "combining technical proficiency in Python scripting, operating systems, and virtualization with an "
-        "industry-validated Trainer of Trainers (ToT) certification. Seeking a full-time position as a Junior SOC Analyst, "
-        "Digital Forensics (DFIR) Analyst, or Junior Security Engineer."
+        "SOC Analyst & Technical Support Engineer at CrossRealms Company and Cybersecurity graduate from Tafila "
+        "Technical University with strong competencies in real-time security monitoring, threat triage, digital forensics, "
+        "and systems troubleshooting. Experienced in CNI defense training with the National Cybersecurity Center (NCSC) "
+        "and co-founding the Jordan Cybersecurity Club (JCC). Combines technical proficiency in SIEM analysis, Python "
+        "scripting, network architecture, and Linux administration with an industry-validated Trainer of Trainers (ToT) "
+        "certification to defend enterprise digital assets and resolve complex technical support challenges."
     )
     pdf.multi_cell(0, 4.2, summary_text)
     
@@ -115,13 +114,34 @@ def generate_pdf(output_dir=r"c:\Users\mohaz\OneDrive\Desktop\CV"):
     # ----------------------------------------------------
     add_section_header("PROFESSIONAL EXPERIENCE")
     
-    # Job 1 (August 2026 - Present): Teacher at Erweam Secondary School for Boys
+    # Job 1 (November 15, 2026 - Present): SOC Analyst & Technical Support Engineer at CrossRealms Company
+    pdf.set_font("helvetica", "B", 9.5)
+    pdf.set_text_color(30, 30, 30)
+    pdf.cell(120, 5, "SOC Analyst & Technical Support Engineer")
+    pdf.set_font("helvetica", "B", 9)
+    pdf.set_text_color(20, 50, 100)
+    pdf.cell(60, 5, "November 15, 2026 - Present", align="R", new_x="LMARGIN", new_y="NEXT")
+    
+    pdf.set_font("helvetica", "I", 9)
+    pdf.set_text_color(80, 80, 80)
+    pdf.cell(0, 4, "CrossRealms Company - Amman, Jordan", new_x="LMARGIN", new_y="NEXT")
+    
+    pdf.set_font("helvetica", "", 8.8)
+    pdf.set_text_color(60, 60, 60)
+    pdf.multi_cell(0, 3.8, (
+        "- Monitor enterprise SIEM environments and SOC dashboards to detect, triage, and escalate real-time threats.\n"
+        "- Conduct security incident analysis, forensic log investigation, and rapid containment across client systems.\n"
+        "- Deliver Tier 1/2 technical support engineering, resolving network, server, and endpoint operational technical issues."
+    ))
+    pdf.ln(1)
+
+    # Job 2 (August 2026 - November 12, 2026): Teacher at Erweam Secondary School for Boys
     pdf.set_font("helvetica", "B", 9.5)
     pdf.set_text_color(30, 30, 30)
     pdf.cell(120, 5, "Computer & Digital Skills Teacher")
     pdf.set_font("helvetica", "B", 9)
     pdf.set_text_color(20, 50, 100)
-    pdf.cell(60, 5, "August 2026 - Present", align="R", new_x="LMARGIN", new_y="NEXT")
+    pdf.cell(60, 5, "August 2026 - November 12, 2026", align="R", new_x="LMARGIN", new_y="NEXT")
     
     pdf.set_font("helvetica", "I", 9)
     pdf.set_text_color(80, 80, 80)
@@ -130,9 +150,9 @@ def generate_pdf(output_dir=r"c:\Users\mohaz\OneDrive\Desktop\CV"):
     pdf.set_font("helvetica", "", 8.8)
     pdf.set_text_color(60, 60, 60)
     pdf.multi_cell(0, 3.8, (
-        "- Instruct and mentor students from 7th to 12th grade in digital skills, computer fundamentals, and IT literacy.\n"
-        "- Deliver structured curricula covering operating systems, basic programming logic, software tools, and cyber safety.\n"
-        "- Design and supervise practical computer lab sessions, evaluate student performance, and foster technical problem-solving."
+        "- Instructed and mentored students from 7th to 12th grade in digital skills, computer fundamentals, and IT literacy.\n"
+        "- Delivered structured curricula covering operating systems, basic programming logic, software tools, and cyber safety.\n"
+        "- Designed and supervised practical computer lab sessions, evaluated student performance, and fostered technical problem-solving."
     ))
     pdf.ln(1)
 
