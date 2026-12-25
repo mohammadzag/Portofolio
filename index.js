@@ -238,7 +238,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     break;
                 case 'cv':
                     printLine('Payload: mohammad_cv.pdf');
-                    printLine('<a href="assets/mohammad_cv.pdf?v=5.6" download class="text-green"><i class="fa-solid fa-file-arrow-down"></i> [CLICK TO DOWNLOAD RESUME]</a>');
+                    printLine('<a href="assets/mohammad_cv.pdf?v=6.0" download class="text-green"><i class="fa-solid fa-file-arrow-down"></i> [CLICK TO DOWNLOAD RESUME]</a>');
                     break;
                 case 'clear':
                     terminalOutput.innerHTML = '';
@@ -480,9 +480,9 @@ document.addEventListener('DOMContentLoaded', () => {
             thumb.setAttribute('data-index', idx);
             
             if (cert.type === 'pdf') {
-                // Placeholder background for PDFs
+                // Styled placeholder background for PDFs
                 thumb.innerHTML = `
-                    <div style="width:100%;height:100%;background:#091512;display:flex;align-items:center;justify-content:center;"></div>
+                    <div class="pdf-thumb-bg"></div>
                     <div class="thumb-label">${cert.title}</div>
                 `;
             } else {
