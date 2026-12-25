@@ -238,7 +238,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     break;
                 case 'cv':
                     printLine('Payload: mohammad_cv.pdf');
-                    printLine('<a href="assets/mohammad_cv.pdf?v=5.2" download class="text-green"><i class="fa-solid fa-file-arrow-down"></i> [CLICK TO DOWNLOAD RESUME]</a>');
+                    printLine('<a href="assets/mohammad_cv.pdf?v=5.6" download class="text-green"><i class="fa-solid fa-file-arrow-down"></i> [CLICK TO DOWNLOAD RESUME]</a>');
                     break;
                 case 'clear':
                     terminalOutput.innerHTML = '';
@@ -452,6 +452,12 @@ document.addEventListener('DOMContentLoaded', () => {
             title: 'Active Directory & Network Footprints Analysis',
             issuer: 'Security Training Institution',
             type: 'image'
+        },
+        {
+            filename: 'splunk_core_certified_power_user.pdf',
+            title: 'Splunk Core Certified Power User (Valid through Dec 2029)',
+            issuer: 'Splunk (a Cisco company) — CSCO15369773 | Verification No.: 61d3ef3a3d90482f915795c1e66a52da',
+            type: 'pdf'
         }
     ];
 

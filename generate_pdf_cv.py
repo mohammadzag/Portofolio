@@ -363,6 +363,13 @@ def generate_pdf(output_dir=r"c:\Users\mohaz\OneDrive\Desktop\CV"):
     pdf.set_text_color(60, 60, 60)
     y_pos = pdf.get_y()
     
+    pdf.write(3.8, "- Splunk Core Certified Power User (Splunk / Cisco, Dec 2026) ")
+    pdf.set_font("helvetica", "B", 8)
+    pdf.set_text_color(0, 100, 255)
+    pdf.write(3.8, "[Cert]\n", link="https://drive.google.com/file/d/1evAFes_Pzs7sdFm2ZiKs9Ah3MCGUIwlU/view?usp=sharing")
+    pdf.set_font("helvetica", "", 8.2)
+    pdf.set_text_color(60, 60, 60)
+    pdf.set_x(15)
     pdf.multi_cell(125, 3.8, (
         "- Claude Code in Action Certificate of Completion (Anthropic)\n"
         "- Microsoft Certified: Cybersecurity Fundamentals\n"
